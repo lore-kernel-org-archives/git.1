@@ -1,88 +1,95 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.171
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.170
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1798315911;
-	b=u+6oiwTYfxfA4vVitnGZ8e44juRteV9pEwFaQWPq2eFMDsuwLloE15Jicf5WpkkxRGXJ
-	 W8Rxnfy0gj3V/UfPG74sEPWG5eqYjH5y+MgMIWq4HyUDM6eGl6sW5eXq6ZUehCSIdf/hC
-	 y2lvWVXSxuF6Rt1GuQK5IY1+9M6ebZCM9C3zD54gfqZtgJQjDBrT6IQpU2hJFPVpouMMh
-	 PnrLX2V8tvds+txZV4rj46OcHwMV4ycE4RL9yzMJYoeggNTWv5+3LDmddPNzo5H4YsRDL
-	 gieG1c1Xa1p7paiZHG0z85NON0sDKLinaX1pYNm1bhTqaRAjAdApmvtT825VZ6HR6vQ==
+	t=1798315921;
+	b=KtAsLQPo0mVx1dRLXtr+T03tYYBwJs2uQ2sZ8wpXy5JGTmvnhnPf4Bx1WOBu9apYZzEa
+	 iSatpmj9ObZxntkiQsLu9cyYqnxGYGIufZIpFiw397mTQ2aKEeuPyPVwFYyxOZoyX7t4k
+	 y6nzcqClLEyYAXwDQDSDqp45FMGJya+OUInooNF8Pmconiguqd1EuB9H+YeSTRK7kQZi8
+	 vNZ3FRoGNFYS89NF577D9dtRECKendBMFD/VkZQtZ9xB9vNxmzsrgrpu4a8XE8WcfjkK8
+	 HS0yt6KhedxpxxteVpdEZSjGhdPQBQv0WdgGww0fSCwkqP9fUY4w7wxnNOmXKcdLW6A==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1798315911;
+	a=rsa-sha256; c=relaxed/relaxed; t=1798315921;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:From:To:Cc:Subject:
-	 Date:Message-ID:X-Mailer:MIME-Version:Content-Transfer-Encoding;
-	bh=DrzgmWPvdAn7UOz+DZGlgfuGr/uMEwNPlhCCsAfH6Q8=;
-	b=kzXtl2LAvBGEchcco9n1Kn+QfSvjWDykIGsAsFufG2JxTKAXiQbdq/6Kl3Vn4sehNhB0
-	 +y4nLdkgE/Kpw/llSehRIAMOpK2zh7uG8OOMEsfSvQBUQBIGCGq9ga19zTuvTIoMSFf0e
-	 yuGUAq+SXbf3qqkku4GU/ezy/+UMBgKOvsGy7VVmy0EoGPoP/rnDuVpY/8Dn+JnSnKXJi
-	 4X0jxfHUtZ8chCguPQaR7fcgp8kJ5IhvBybFEEN8/+tyWzldhsWTC9+4g4WbSalQ2CBz0
-	 WyeNj6cG/V9ytBgkw1OiiJTZnsroF2m8XVig1A7RZZH9DvfVSTVid9wkWAVPFtrUP/g==
+	 Date:Message-ID:X-Mailer:In-Reply-To:References:MIME-Version:
+	 Content-Transfer-Encoding;
+	bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
+	b=R9fhWLL7pSoQBL6O+gkEs0aJgJ8+nIsOP8DtG52ibuXlsVJaELXOTOt1jH4g1gvPvQJw
+	 e/yyhS80WMcwR38PCd5nbYS/kp1X3FOQSRiJwnNHPQgydEiEvM8jC2K7vFFqvymUE27Ia
+	 nUn7+vX8SmcRpdA/lJcv2MH5zve4sNG5DOpBaFnaWN5XmUkqUagj4xgLwxCp9d4N4jofs
+	 sRmyYoaVzzzajcYoMNtG1QeYU57llUpbs0icGbUd7fCgA1JdJVMy0vz28a7GrWCZFwwK9
+	 0ImVawHDHYi8MKSePKRvnTx1if8J9oQcGaMFZJvgvNtlFHr0bv7t7YjCHbO3U7wjwuQ==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=K3VxggUh;
-	arc=none smtp.remote-ip=209.85.128.171
-Received: from mail-yw1-f171.google.com (mail-yw1-f171.google.com [209.85.128.171])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Gxtma9WT;
+	arc=none smtp.remote-ip=209.85.128.170
+Received: from mail-yw1-f170.google.com (mail-yw1-f170.google.com [209.85.128.170])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 54C29606A31A
-	for <git@vger.kernel.org>; Sat, 26 Dec 2026 20:11:51 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 54C29606A31A
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EE419606A31A
+	for <git@vger.kernel.org>; Sat, 26 Dec 2026 20:12:00 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EE419606A31A
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=K3VxggUh
-Received: by mail-yw1-f171.google.com with SMTP id 00721157ae682-8b8f7e93005so35263097b3.1
-        for <git@vger.kernel.org>; Sat, 26 Dec 2026 12:11:51 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Gxtma9WT
+Received: by mail-yw1-f170.google.com with SMTP id 00721157ae682-8b92245c36dso30440747b3.3
+        for <git@vger.kernel.org>; Sat, 26 Dec 2026 12:12:00 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1798315910; x=1798920710; darn=vger.kernel.org;
-        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
-         :to:from:from:to:cc:subject:date:message-id:reply-to:content-type;
-        bh=DrzgmWPvdAn7UOz+DZGlgfuGr/uMEwNPlhCCsAfH6Q8=;
-        b=K3VxggUhnRNwdJ+T9FLMyKlHv1GAGUf8HCrfuDXY87hXCGf5bL3LjeaBZdTvAMAgKt
-         KU2curDXOf0VEnqzbL4Hy4wdS/1O3Cym+X7LCohHHq2TMu2gTJvPXzToyhRSVEIr9ZfT
-         t6dwv7jIycr6ogbrTYSL+oj6bto4VQZx/HeZpyqWfu2ot1l7Ap0YMepGfOxZDgE+Lg5V
-         Fha57DD4jSrMlNSnm0wypf8JNS50hd8g9DbFkT6Q3fENnGwxVtN0uitBj2naqBkEpFSe
-         8hzudcZyZIMIBpX53hsxxqWuclKTKOftzQjD7PLIQ1GoeozmISn5RM4MGN5ldvk/IRyv
-         CUBQ==
-X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1798315910; x=1798920710;
-        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
-         :to:from:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+        d=gmail.com; s=20260707; t=1798315920; x=1798920720; darn=vger.kernel.org;
+        h=content-transfer-encoding:mime-version:references:in-reply-to
+         :message-id:date:subject:cc:to:from:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=DrzgmWPvdAn7UOz+DZGlgfuGr/uMEwNPlhCCsAfH6Q8=;
-        b=r8JfSFfZoHEs/NJRIiAgbRJnTkQL8H+sfL/BWsFU1Jjk8gBwAua26wK/+ihpkeY+EY
-         7hGqFN4FNqAn5f+sH/KTJJ7BmWaoNFEFXyiCpUOlVx6tQQEXiI1xsbcI2RVgTLakYm14
-         TT+bnvQh+MfrFRFQ85zzF0LTWXIc//IkI8RI4g3HtancklWGkiXog1yqjdUp/Vwtlf0E
-         DMnv4DOWQGsQFi5Z6+GEgzZ3oeEdpgGA9NUXPq7URQ6/pjSwTcxdqTottR2xljQ87EBM
-         X/sSmuxUz5heiON3M9mGl1nRBu3ZP686UrAchwFJNRSl+6J8XSbBKfJrlGhAEgG5YyTK
-         72IQ==
-X-Gm-Message-State: AB4q+uF6iV2ilPNduIfvOMqBH/VJmtm06A0u74k3zB9VyZAmA5bOc7iP
-	jy6g/q3ZZ5bNiSPO10A2NHyU9xfUvtvbmFYvlO3uChm64ykaSGnVh7NVz1NvF9hm
-X-Gm-Gg: AZFdTZcmXPBeEeThQ2Sv+R7XKwtH+BxrTrHlPsCaIU244bY7mLPMPvbIvvlquBUTxRh
-	EyNr/eqxdfKli49dNjid28Npk04zM9otgdBQTYxRJXMV8pqyUk8qKl3z7ZAT+tV0yL/3DIMXHSp
-	hhYJE5PNQm0OQca3Tfh0zA7ymtiEZ1wnJxI4yEWNC24plBvSCOywORpeaeTxz79zj09geF5SoVH
-	zlhsynCJcYc9r0njKwds3v7Y0v3eqNc63Z5ngGMdTby32IxpGYHcJrh5465vd2MH2rRSWWHBozE
-	KlZkqLHJSOrxTsqk7kq6Jjl9uGbwl3sFcHvyy/sLqvi5LlUq8tbqUc+5hWAwnwZ4aBqZKPDiYhN
-	PuccOwn+Od+lMe7ZX4mKexjNErHYqDjWPla32Tl/YVJXQzAZatfYXMCxKK0LkGuQx0zklz7t3Cm
-	RuGXBxVOvvRHli/kpEd48CNNzxNA3dqWxdcy0m6boXRBsr90W5vbtNv+Y9Gx7V5rB2GMJsdJPEq
-	z3VjaxijXeuNhfqUAN/ATliq/XrkQQJWGodkxSoDfj4o+cSebQ/PB5h3fPprb+ScBq1VqXzvHg8
-	yP5H6mLSPM37Fr+IBL8INYhtyeKo2jpv4jIpUywLJRotsnj5BiDhSVMLRXZs+9VRzEk1x1xyQdS
-	lfTPPkaZ7qSOlHlOkYM75IQDVjvkZy8LVuXFDVFsCwTHbPXpSESKmpwkWMnj689Svt8k5/l6u
-X-Received: by 2002:a05:690c:e64c:10b0:8b7:bb35:4c62 with SMTP id 00721157ae682-8b91913cc95mr23030857b3.9.1798315910294;
-        Sat, 26 Dec 2026 12:11:50 -0800 (PST)
+        bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
+        b=Gxtma9WTlzpT2h9yBITleHYqLFCQHOdq3w9SGnSEGqu0tUhLpTGSaT78AsxtxyV2sZ
+         8c6t1D/6XmdQNFqd7qe/kqr+MWSv2FkPd3BKjdKUorHmuavY7jqpDyFYX4PfBmJKoIJP
+         Z3QxITtye1wB2lwkWkOKHMlh2IixFRLs5J/0LlrrorOsYPVjK7WVaquNXP+jb4gvmagR
+         8lK8O6dBvACShoIjEdAxSvRPxLWGdaGC5fW8mTkcGEYYv3pcGc1DZHxznHQ7OHBDhbcO
+         MH4q1stDhSkQuFoqwtsI410Ojlvr1/9AlsyFpBbYs7tiXkOB/LAhEDAJjAiBZPNNVPUV
+         CcRg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798315920; x=1798920720;
+        h=content-transfer-encoding:mime-version:references:in-reply-to
+         :message-id:date:subject:cc:to:from:x-gm-gg:x-gm-message-state:from
+         :to:cc:subject:date:message-id:reply-to:content-type;
+        bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
+        b=BtKsYCosv2KDsL/8GxmyLP6h0ROUF2fKOJu9yGc9M4rcm5QsEcyIz2OIMCdDr9/XdJ
+         H6Sd+0Qr6XeNObqeVAprsc0OpBbyGTBj/S/NQSvXvQ06jiek7js1ULsv3EgaecdlFg0+
+         SoTyGBnwSiL15MU9i8ulvbR441CZDWocAcYopEae+7n5MdN1PiZNIL53Mj7kMb77PX9D
+         8UswzvLUzyu6F5EDyysKLh8KIRbc/HUm9jbq2zkEKluDFB8xKLF0SpeAoJ++NApEhcdy
+         cMNe7/PT+WWXSoOkBsv3rp5O2MVELfSQD/BvVDbb96Xr+/tvnzRXJsN3JKBCBmoQpD6c
+         9pYg==
+X-Gm-Message-State: AB4q+uF/IhPajFfq6ji97RFNLH/3lyoDe5PzXRHIlB7oP8DECIVaYbRW
+	fV1K0fxG2RmVRCb5PSHmOVZE2OAKarIS3yb9ymDPs9rEwQQITvNxs9fmtIheeEYG
+X-Gm-Gg: AZFdTZf/JLODvNNXkl/DMv9JXaR94e17Pla/rGaBR09s20vzsEmS02G8ahxjMPqBTfg
+	j8HopAFgJHecXNH92oaEqywKYwTze2Rdv2EQY33XAsjbuu3tJRmDyGP81aoMsCfgegQEzKRaKUr
+	k9Qu2VNifnxHJX6dX5F+uvOF1sYgGtN5z7CLnPnQ7yKzwRtwmtqiEMV2Se1uKXm7BTVU1QRYatO
+	oBTbZrah6jZipinXQYrAsgQm0SWZh6nNpohBU3RJUhZvflFHGE/19JDN7WkQtYwdnR2xYbM1GX7
+	BvpYAmH3MngBLFmZmPNN8RUiJjSf5+/cNnBt4PNDR1gwfWmMKlShDeRF7c7uUYWMNjswpWFy/kt
+	nI3X3u22Mr7Bet1fq5NAhRyjuk7gQqjwJ6cZoMVQEq0jK8ymBSllfQaznWaMZ5J+j/4l0oE8HLL
+	P4Jd6bbhRjhtwi/1pyucFeI5HmDwXKlwoveYXqRay7VJ8isY/XjnPTgoGD85+LbiPldYlU+feo0
+	DJyO762h6U0JUSBJA4fgYM+eo+wxNQyg+VMPX6ECOk2NXjv0MyezAFir1QNUxVJvptF/7ojZgnx
+	ojt3PS9wAYY95gP+7+/TCD6uAYiKRynK/yJLya4LYmcHaxKanlP7mkZojkWsLJXC12DK3vf6NnQ
+	cwFBnCYxTFspPQ8kM0oh5zjZ1b6Zt5bVS1elw0F+jt3HJ2Y2UZavyxfVAtiC92Ef7FygAPmzR
+X-Received: by 2002:a05:690c:5809:b0:8b9:1ed5:8e41 with SMTP id 00721157ae682-8b91ed58f28mr36446317b3.68.1798315919957;
+        Sat, 26 Dec 2026 12:11:59 -0800 (PST)
 Received: from merguez.lyrebird-fence.ts.net ([2605:a601:9d46:600::9])
-        by smtp.gmail.com with ESMTPSA id 00721157ae682-8b8eea7dddbsm96074697b3.22.2026.12.26.12.11.48
+        by smtp.gmail.com with ESMTPSA id 00721157ae682-8b8eea7dddbsm96074697b3.22.2026.12.26.12.11.58
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Sat, 26 Dec 2026 12:11:49 -0800 (PST)
+        Sat, 26 Dec 2026 12:11:59 -0800 (PST)
 From: "D. Ben Knoble" <ben.knoble@gmail.com>
 To: git@vger.kernel.org
-Cc: "D. Ben Knoble" <ben.knoble@gmail.com>
-Subject: [PATCH 0/3] Rename prefetch refs when renaming a remote
-Date: Sat, 26 Dec 2026 15:11:23 -0500
-Message-ID: <cover.1798315775.git.ben.knoble@gmail.com>
+Cc: "D. Ben Knoble" <ben.knoble@gmail.com>,
+	Han Jiang <jhcarl0814@gmail.com>,
+	Junio C Hamano <gitster@pobox.com>,
+	Patrick Steinhardt <ps@pks.im>
+Subject: [PATCH 1/3] remote: extract rename_refs helper
+Date: Sat, 26 Dec 2026 15:11:24 -0500
+Message-ID: <886e692ee62db51725114a0bdd987c8a5127aebc.1798315775.git.ben.knoble@gmail.com>
 X-Mailer: git-send-email 2.98.0.316.g4bc28cfb24.dirty
+In-Reply-To: <cover.1798315775.git.ben.knoble@gmail.com>
+References: <cover.1798315775.git.ben.knoble@gmail.com>
 X-Mailing-List: git@vger.kernel.org
 List-Id: <git.vger.kernel.org>
 List-Post: <mailto:git@vger.kernel.org>
@@ -94,38 +101,46 @@ Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
 
-Topic name: dk/remote-rename-prefetch-refs
+A future commit will rename more than just refs/remotes refs, so
+let's make it easy to trigger multiple renames with centralized error
+reporting.
 
-Topic summary: git-remote(1) was taught to also rename prefetch refs
-when renaming a remote.
+Signed-off-by: D. Ben Knoble <ben.knoble@gmail.com>
+---
+ builtin/remote.c | 13 ++++++++-----
+ 1 file changed, 8 insertions(+), 5 deletions(-)
 
-Hi all, this short series helps Git not leave behind old prefetch refs
-when a remote is renamed. As patch 3/3 explains, when renaming a remote
-in a repository with maintenance enabled, the old prefetch refs stick
-around. The next maintenance run fetches new prefetch refs, leaving the
-user to clean up the old refs (if they notice).
-
-I don't see a use for the old prefetch refs, personally, if a remote has
-been renamed, and they take up space which can be reclaimed by removing
-them. By renaming them to fit the new hierarchy, we effectively remove
-the old ones.
-
-Patches 1/3 and 2/3 do some preliminary refactoring to avoid some
-duplicate code and allow the rename strbuf manipulation to correctly
-respond to new contexts; they should create no behavior change.
-
-Thanks!
-
-[1/3] remote: extract rename_refs helper
-[2/3] remote: rename refs relative to a dynamic prefix
-[3/3] remote: rename prefetch refs with corresponding remote
-
- builtin/remote.c       | 29 ++++++++++++++++++++++++-----
- t/t7900-maintenance.sh |  5 +++++
- 2 files changed, 29 insertions(+), 5 deletions(-)
-
-
-base-commit: 4bc28cfb24f1399d60b7b9ca8c15fca5075cbee6
+diff --git a/builtin/remote.c b/builtin/remote.c
+index fb7e5b114f..a2b275e7a1 100644
+--- a/builtin/remote.c
++++ b/builtin/remote.c
+@@ -759,6 +759,13 @@ static int rename_one_ref(const struct reference *ref, void *cb_data)
+ 	return error;
+ }
+ 
++static void rename_refs(struct rename_info *rename,
++		       struct refs_for_each_ref_options *opts) {
++	if (refs_for_each_ref_ext(get_main_ref_store(the_repository),
++				  rename_one_ref, rename, opts) < 0)
++		die(_("queueing remote ref renames failed: %s"), rename->err->buf);
++}
++
+ static int migrate_file(struct remote *remote)
+ {
+ 	struct strbuf buf = STRBUF_INIT;
+@@ -927,11 +934,7 @@ static int mv(int argc, const char **argv, const char *prefix,
+ 		strbuf_reset(&buf);
+ 		strbuf_addf(&buf, "refs/remotes/%s/", rename.old_name);
+ 		opts.prefix = buf.buf;
+-
+-		result = refs_for_each_ref_ext(get_main_ref_store(the_repository),
+-					       rename_one_ref, &rename, &opts);
+-		if (result < 0)
+-			die(_("queueing remote ref renames failed: %s"), rename.err->buf);
++		rename_refs(&rename, &opts);
+ 
+ 		result = ref_transaction_prepare(rename.transaction, &err);
+ 		if (result < 0) {
 -- 
 2.98.0.316.g4bc28cfb24.dirty
 
