@@ -1,92 +1,93 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.170
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.172
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1798315921;
-	b=KtAsLQPo0mVx1dRLXtr+T03tYYBwJs2uQ2sZ8wpXy5JGTmvnhnPf4Bx1WOBu9apYZzEa
-	 iSatpmj9ObZxntkiQsLu9cyYqnxGYGIufZIpFiw397mTQ2aKEeuPyPVwFYyxOZoyX7t4k
-	 y6nzcqClLEyYAXwDQDSDqp45FMGJya+OUInooNF8Pmconiguqd1EuB9H+YeSTRK7kQZi8
-	 vNZ3FRoGNFYS89NF577D9dtRECKendBMFD/VkZQtZ9xB9vNxmzsrgrpu4a8XE8WcfjkK8
-	 HS0yt6KhedxpxxteVpdEZSjGhdPQBQv0WdgGww0fSCwkqP9fUY4w7wxnNOmXKcdLW6A==
+	t=1798315924;
+	b=tjAZauhHuZRs16zR8TtimEEr6Dhu/Gnybp7ZIC9m7PWTWWW42+CoEAXx5DaejY85AhRI
+	 0uWWHVArC+b9ha4CZFnDEGk4WSD3V3jVsgXvu0Br3ac5506Pti6+j/F11mLkAJP1v9OiI
+	 qibfukpLe6Og12qhnYNfGzbHc34fIvi7IK8W0yjzQZNLcFLs5SByB8AiLagaJHfvX8YAT
+	 Tgrqx2CYSDANV80JEEF3TBhoZvPBObafJI+PMbcsxA0GB4a9Ugt/O9s9lG10bg8mla66N
+	 P76JcBal5wJYVbmY1N1RWokTGPRORqmF7es/BzjNtG+U2DWxYiLsaXo/Ip/jt4185mw==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1798315921;
+	a=rsa-sha256; c=relaxed/relaxed; t=1798315924;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:From:To:Cc:Subject:
 	 Date:Message-ID:X-Mailer:In-Reply-To:References:MIME-Version:
 	 Content-Transfer-Encoding;
-	bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
-	b=R9fhWLL7pSoQBL6O+gkEs0aJgJ8+nIsOP8DtG52ibuXlsVJaELXOTOt1jH4g1gvPvQJw
-	 e/yyhS80WMcwR38PCd5nbYS/kp1X3FOQSRiJwnNHPQgydEiEvM8jC2K7vFFqvymUE27Ia
-	 nUn7+vX8SmcRpdA/lJcv2MH5zve4sNG5DOpBaFnaWN5XmUkqUagj4xgLwxCp9d4N4jofs
-	 sRmyYoaVzzzajcYoMNtG1QeYU57llUpbs0icGbUd7fCgA1JdJVMy0vz28a7GrWCZFwwK9
-	 0ImVawHDHYi8MKSePKRvnTx1if8J9oQcGaMFZJvgvNtlFHr0bv7t7YjCHbO3U7wjwuQ==
+	bh=A+PIkPGcxsS86j1dqPpyBQ9ZD5r+GgDUBTKIjvjh4f8=;
+	b=yHgirwNzjDVaL4YKPZ6DR/VoB6DZyTaxyW+LNAC/V1kyicL0bFq+HdYKcDKjFzcX61gz
+	 nTIWnvYNqcOslDs3kufsRC85DheXToSOarwVPImNhNPUIus8OyeBCqJS0Ml95hfyhI6Iw
+	 sh+L4hGfi5alUFrdjWzeZVfON4SjlFzN5Opvi550f/TO86fPrkR11sODFcl6s9aZXwSof
+	 uBXFCm5C6mr2AHu0ij2tdx4H1JI3u2Hegmp8NG5trILIzoijG6loK/+7ruBzQU+3YLAwT
+	 CjaLdFD86iT2M+raJYXG1Atq77ml3PcVE+hlo9J0Zz5VHdcrwu89sP/NX+8Pby5cmQA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Gxtma9WT;
-	arc=none smtp.remote-ip=209.85.128.170
-Received: from mail-yw1-f170.google.com (mail-yw1-f170.google.com [209.85.128.170])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=qtaorWsd;
+	arc=none smtp.remote-ip=209.85.128.172
+Received: from mail-yw1-f172.google.com (mail-yw1-f172.google.com [209.85.128.172])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EE419606A31A
-	for <git@vger.kernel.org>; Sat, 26 Dec 2026 20:12:00 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EE419606A31A
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 53406606A31A
+	for <git@vger.kernel.org>; Sat, 26 Dec 2026 20:12:04 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 53406606A31A
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Gxtma9WT
-Received: by mail-yw1-f170.google.com with SMTP id 00721157ae682-8b92245c36dso30440747b3.3
-        for <git@vger.kernel.org>; Sat, 26 Dec 2026 12:12:00 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=qtaorWsd
+Received: by mail-yw1-f172.google.com with SMTP id 00721157ae682-8b9149a795dso35983187b3.0
+        for <git@vger.kernel.org>; Sat, 26 Dec 2026 12:12:04 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1798315920; x=1798920720; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1798315923; x=1798920723; darn=vger.kernel.org;
         h=content-transfer-encoding:mime-version:references:in-reply-to
          :message-id:date:subject:cc:to:from:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
-        b=Gxtma9WTlzpT2h9yBITleHYqLFCQHOdq3w9SGnSEGqu0tUhLpTGSaT78AsxtxyV2sZ
-         8c6t1D/6XmdQNFqd7qe/kqr+MWSv2FkPd3BKjdKUorHmuavY7jqpDyFYX4PfBmJKoIJP
-         Z3QxITtye1wB2lwkWkOKHMlh2IixFRLs5J/0LlrrorOsYPVjK7WVaquNXP+jb4gvmagR
-         8lK8O6dBvACShoIjEdAxSvRPxLWGdaGC5fW8mTkcGEYYv3pcGc1DZHxznHQ7OHBDhbcO
-         MH4q1stDhSkQuFoqwtsI410Ojlvr1/9AlsyFpBbYs7tiXkOB/LAhEDAJjAiBZPNNVPUV
-         CcRg==
+        bh=A+PIkPGcxsS86j1dqPpyBQ9ZD5r+GgDUBTKIjvjh4f8=;
+        b=qtaorWsd9VEizo8E7VLWVNUQlAoHutcLlkGlSR7R8rn+Dxppke/QXhaOzaEj/uDc9C
+         mm620b0xH8BV0yA1onwEZTYogRuBVI48F+xr6/fZiqRWawmTWsOdDV5JuRZr7/Sajt1w
+         k90v3064aYQAMqQC0gZK51YLg/7OWlWOel5vYZCEo3yZZ49NTHj274EHyRCtpoRtcAYV
+         eqdf+RqHMuiXNGrzfOXmmnBrOmWQZL04+RWT7tpVjT88XxHK9wOwrDVvaFUKuX/kHHCW
+         NozR7J0bmyqGtrrQYlMQNKCEX+junuOe4OEdbRtchX/MSOFNqW+fc1z8jTMfE6luWr72
+         IZ6w==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1798315920; x=1798920720;
+        d=1e100.net; s=20260707; t=1798315923; x=1798920723;
         h=content-transfer-encoding:mime-version:references:in-reply-to
          :message-id:date:subject:cc:to:from:x-gm-gg:x-gm-message-state:from
          :to:cc:subject:date:message-id:reply-to:content-type;
-        bh=tReZ1bIGDNt98Cf+lwze9vyslAuhr0EuRcnpKtqlpFc=;
-        b=BtKsYCosv2KDsL/8GxmyLP6h0ROUF2fKOJu9yGc9M4rcm5QsEcyIz2OIMCdDr9/XdJ
-         H6Sd+0Qr6XeNObqeVAprsc0OpBbyGTBj/S/NQSvXvQ06jiek7js1ULsv3EgaecdlFg0+
-         SoTyGBnwSiL15MU9i8ulvbR441CZDWocAcYopEae+7n5MdN1PiZNIL53Mj7kMb77PX9D
-         8UswzvLUzyu6F5EDyysKLh8KIRbc/HUm9jbq2zkEKluDFB8xKLF0SpeAoJ++NApEhcdy
-         cMNe7/PT+WWXSoOkBsv3rp5O2MVELfSQD/BvVDbb96Xr+/tvnzRXJsN3JKBCBmoQpD6c
-         9pYg==
-X-Gm-Message-State: AB4q+uF/IhPajFfq6ji97RFNLH/3lyoDe5PzXRHIlB7oP8DECIVaYbRW
-	fV1K0fxG2RmVRCb5PSHmOVZE2OAKarIS3yb9ymDPs9rEwQQITvNxs9fmtIheeEYG
-X-Gm-Gg: AZFdTZf/JLODvNNXkl/DMv9JXaR94e17Pla/rGaBR09s20vzsEmS02G8ahxjMPqBTfg
-	j8HopAFgJHecXNH92oaEqywKYwTze2Rdv2EQY33XAsjbuu3tJRmDyGP81aoMsCfgegQEzKRaKUr
-	k9Qu2VNifnxHJX6dX5F+uvOF1sYgGtN5z7CLnPnQ7yKzwRtwmtqiEMV2Se1uKXm7BTVU1QRYatO
-	oBTbZrah6jZipinXQYrAsgQm0SWZh6nNpohBU3RJUhZvflFHGE/19JDN7WkQtYwdnR2xYbM1GX7
-	BvpYAmH3MngBLFmZmPNN8RUiJjSf5+/cNnBt4PNDR1gwfWmMKlShDeRF7c7uUYWMNjswpWFy/kt
-	nI3X3u22Mr7Bet1fq5NAhRyjuk7gQqjwJ6cZoMVQEq0jK8ymBSllfQaznWaMZ5J+j/4l0oE8HLL
-	P4Jd6bbhRjhtwi/1pyucFeI5HmDwXKlwoveYXqRay7VJ8isY/XjnPTgoGD85+LbiPldYlU+feo0
-	DJyO762h6U0JUSBJA4fgYM+eo+wxNQyg+VMPX6ECOk2NXjv0MyezAFir1QNUxVJvptF/7ojZgnx
-	ojt3PS9wAYY95gP+7+/TCD6uAYiKRynK/yJLya4LYmcHaxKanlP7mkZojkWsLJXC12DK3vf6NnQ
-	cwFBnCYxTFspPQ8kM0oh5zjZ1b6Zt5bVS1elw0F+jt3HJ2Y2UZavyxfVAtiC92Ef7FygAPmzR
-X-Received: by 2002:a05:690c:5809:b0:8b9:1ed5:8e41 with SMTP id 00721157ae682-8b91ed58f28mr36446317b3.68.1798315919957;
-        Sat, 26 Dec 2026 12:11:59 -0800 (PST)
+        bh=A+PIkPGcxsS86j1dqPpyBQ9ZD5r+GgDUBTKIjvjh4f8=;
+        b=W8ENS14mtI9u3zJ1nYat/BxRjzBeOr9cAccqG9efyxGhljJdm1RfFEeizou+c7xMtF
+         OHfIjokgzFM9kMAZDO7XX/rGoh+wHUUjeiCuu2EPIq1rfjhzYfmU1ZsiXVhbguII9FlT
+         8LhGj9pk3txWOVQFLfnMSKOOT89CeYe2HgUwrftvT0J7ANmQcKFIPySabDYx72Kl/Jv6
+         +9Elq5Ah7rIyvyfUo5fOO4mUeHzo1Hh8XTThU1qfvDxliZwm0ALiAzM1fXxy+XtlimOR
+         9p3UjB45OzcdN8GL/uryutAzYjQHtWY8UguLsZIyze+IObqjSAN1kfd/+ukzOIRNN9uH
+         InJw==
+X-Gm-Message-State: AB4q+uHBhdyWiL+XkLQfeVtgKWfMx2d0iFG/RhqVz78OcyuCJ22McrKp
+	+fnJZTTKRrCXC4nsrbAm3wf6av0NJY1GjHqJQhxnqm8MbWE7aVceHJGiXJEyvnKF
+X-Gm-Gg: AZFdTZdlhJC/El3wlpV8karDK9StvioSDtGf1FwzcHfbLCNNHqvzHHDo/crVqY+EVU4
+	l0q9VyS9sGwFsox5kQCC728GiuavFrfNhy/qNVtPA2vpGa7aJgh62nYOG34M7DdKer/7Pn1DScN
+	YERavRCu8LuOiSw2w96olU53h7KBT8SJoCmREdx1SgPNdFIEnDF97UPUlDVBVAhqC/nTete6/W7
+	xJoTnO5LNoXMB1xGe86XR+AfPKMYyFZQypkOh6RSjmSAU6dg07w+yyyF69u3lNrNxyDVrgzx+vM
+	zp+gVuEglD93lXpDOuhrWLhcND+7Rj7IN9nPdLxbd0vz2JpnHtTS58Ay2P4NKIsGE3fhz1MrWAc
+	cgnIyiMa/jRTB7fpXTwN6QWxAE2QbK25JGOFjpM5kp56+71QDagXyk2cSA6ir1ku4GQ0KO8W3y9
+	fl7A0Wvd9wP5GSxP+Tu6FOTNpCY+rbwzeHSkn7L5yj/AJWY51ddjwlpLkmwywr3UoxrFBgTwm9n
+	woB7/GW2ZJ1ZUvzSb0QBMlj0AToP3UDJ29CJqD26YCyEmrX//e8yhmv770SxKj0IG65n/ORoWED
+	JuwJUKTSp9WQczAkht3LDVfTvZx8tHONTIPFdlojK8E6lOc+8EVbhF46z5eP/D1HfO5C/M42t+s
+	B9tMTKElXA5AqFeoi+1LGtd6ilPh+vCGhyr0zwRIIV8vlYYRvfL1pVOj1kUWHahtwQAscF+iJCQ
+	==
+X-Received: by 2002:a05:690c:60c6:b0:8b9:5871:7b3b with SMTP id 00721157ae682-8b958717d5dmr9831557b3.15.1798315923395;
+        Sat, 26 Dec 2026 12:12:03 -0800 (PST)
 Received: from merguez.lyrebird-fence.ts.net ([2605:a601:9d46:600::9])
-        by smtp.gmail.com with ESMTPSA id 00721157ae682-8b8eea7dddbsm96074697b3.22.2026.12.26.12.11.58
+        by smtp.gmail.com with ESMTPSA id 00721157ae682-8b8eea7dddbsm96074697b3.22.2026.12.26.12.12.02
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Sat, 26 Dec 2026 12:11:59 -0800 (PST)
+        Sat, 26 Dec 2026 12:12:03 -0800 (PST)
 From: "D. Ben Knoble" <ben.knoble@gmail.com>
 To: git@vger.kernel.org
 Cc: "D. Ben Knoble" <ben.knoble@gmail.com>,
 	Han Jiang <jhcarl0814@gmail.com>,
-	Junio C Hamano <gitster@pobox.com>,
-	Patrick Steinhardt <ps@pks.im>
-Subject: [PATCH 1/3] remote: extract rename_refs helper
-Date: Sat, 26 Dec 2026 15:11:24 -0500
-Message-ID: <886e692ee62db51725114a0bdd987c8a5127aebc.1798315775.git.ben.knoble@gmail.com>
+	Patrick Steinhardt <ps@pks.im>,
+	Junio C Hamano <gitster@pobox.com>
+Subject: [PATCH 2/3] remote: rename refs relative to a dynamic prefix
+Date: Sat, 26 Dec 2026 15:11:25 -0500
+Message-ID: <3586ee37e7462aff13c9387b5200c77f2114cc94.1798315775.git.ben.knoble@gmail.com>
 X-Mailer: git-send-email 2.98.0.316.g4bc28cfb24.dirty
 In-Reply-To: <cover.1798315775.git.ben.knoble@gmail.com>
 References: <cover.1798315775.git.ben.knoble@gmail.com>
@@ -101,46 +102,49 @@ Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
 
-A future commit will rename more than just refs/remotes refs, so
-let's make it easy to trigger multiple renames with centralized error
-reporting.
+When computing the renamed ref, we take the existing refname (e.g.,
+refs/remotes/old) and splice in the new name (e.g., new) starting from
+the "refs/remotes/" prefix.
+
+A future commit will rename refs outside the refs/remotes/ namespace,
+though, so adapt the rename machinery to specify a prefix from which to
+start. Make the only caller pass "refs/remotes/", so there's no behavior
+change.
 
 Signed-off-by: D. Ben Knoble <ben.knoble@gmail.com>
 ---
- builtin/remote.c | 13 ++++++++-----
- 1 file changed, 8 insertions(+), 5 deletions(-)
+ builtin/remote.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/builtin/remote.c b/builtin/remote.c
-index fb7e5b114f..a2b275e7a1 100644
+index a2b275e7a1..f1b7c9eda0 100644
 --- a/builtin/remote.c
 +++ b/builtin/remote.c
-@@ -759,6 +759,13 @@ static int rename_one_ref(const struct reference *ref, void *cb_data)
- 	return error;
+@@ -608,6 +608,7 @@ static int add_branch_for_removal(const struct reference *ref, void *cb_data)
  }
  
-+static void rename_refs(struct rename_info *rename,
-+		       struct refs_for_each_ref_options *opts) {
-+	if (refs_for_each_ref_ext(get_main_ref_store(the_repository),
-+				  rename_one_ref, rename, opts) < 0)
-+		die(_("queueing remote ref renames failed: %s"), rename->err->buf);
-+}
-+
- static int migrate_file(struct remote *remote)
+ struct rename_info {
++	const char *namespace;
+ 	const char *old_name;
+ 	const char *new_name;
+ 	struct ref_transaction *transaction;
+@@ -623,7 +624,7 @@ static void compute_renamed_ref(struct rename_info *rename,
  {
- 	struct strbuf buf = STRBUF_INIT;
-@@ -927,11 +934,7 @@ static int mv(int argc, const char **argv, const char *prefix,
+ 	strbuf_reset(out);
+ 	strbuf_addstr(out, refname);
+-	strbuf_splice(out, strlen("refs/remotes/"), strlen(rename->old_name),
++	strbuf_splice(out, strlen(rename->namespace), strlen(rename->old_name),
+ 		      rename->new_name, strlen(rename->new_name));
+ }
+ 
+@@ -934,6 +935,7 @@ static int mv(int argc, const char **argv, const char *prefix,
  		strbuf_reset(&buf);
  		strbuf_addf(&buf, "refs/remotes/%s/", rename.old_name);
  		opts.prefix = buf.buf;
--
--		result = refs_for_each_ref_ext(get_main_ref_store(the_repository),
--					       rename_one_ref, &rename, &opts);
--		if (result < 0)
--			die(_("queueing remote ref renames failed: %s"), rename.err->buf);
-+		rename_refs(&rename, &opts);
++		rename.namespace = ref_namespace[NAMESPACE_REMOTE_REFS].ref;
+ 		rename_refs(&rename, &opts);
  
  		result = ref_transaction_prepare(rename.transaction, &err);
- 		if (result < 0) {
 -- 
 2.98.0.316.g4bc28cfb24.dirty
 
